@@ -1,0 +1,27 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+Envs/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build files
+build/
+dist/
+
+# Local databases
+*.sqlite3
+*.db

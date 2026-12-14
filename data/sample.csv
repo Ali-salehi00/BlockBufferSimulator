@@ -1,0 +1,26 @@
+record_id,title,category
+1,Python Basics,Programming
+2,Data Structures,Computer Science
+3,Operating Systems,System
+4,Computer Networks,Networking
+5,Database Systems,Database
+6,Artificial Intelligence,AI
+7,Information Retrieval,Computer Science
+8,Algorithm Design,Programming
+9,Machine Learning,AI
+10,Cyber Security,Security
+11,Web Development,Programming
+12,Software Engineering,Engineering
+13,Digital Logic,Hardware
+14,Computer Architecture,Hardware
+15,Theory of Languages,Computer Science
+16,Data Mining,AI
+17,Cloud Computing,Networking
+18,Computer Graphics,Graphics
+19,Operating Systems Design,System
+20,Software Testing,Engineering
+21,Python Advanced,Programming
+22,Network Security,Security
+23,Big Data,Database
+24,Compiler Design,Computer Science
+25,Distributed Systems,System
